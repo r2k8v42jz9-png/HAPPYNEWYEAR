@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+.vercel
+.env*
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+qr-code.*
+__pycache__
+
+# never publish keys, logs or editor / system files
+*.pem
+*.key
+*.p12
+*.log
+.vscode/
+.idea/
+.claude/
